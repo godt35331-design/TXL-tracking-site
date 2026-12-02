@@ -9,7 +9,7 @@ const getResendClient = () => {
  * Clean corporate email layout. One brand color (TXL Navy #0F172A) with neutral greys, no icons or emoji.
  */
 // Customer support number (phone calls only). Override with SUPPORT_PHONE in the environment.
-const SUPPORT_PHONE = process.env.SUPPORT_PHONE || '+44 7456 066354';
+const SUPPORT_PHONE = process.env.SUPPORT_PHONE || '+44 7537 153468';
 const SUPPORT_PHONE_LINK = `tel:${SUPPORT_PHONE.replace(/[^+\d]/g, '')}`;
 const SUPPORT_WHATSAPP_LINK = `https://wa.me/${SUPPORT_PHONE.replace(/\D/g, '')}`;
 

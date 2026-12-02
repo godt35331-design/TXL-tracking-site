@@ -215,9 +215,9 @@ const GPS_COORDINATES = {
 };
 
 // Customer support contact (phone calls only)
-const SUPPORT_PHONE = '+44 7456 066354';
-const SUPPORT_PHONE_LINK = 'tel:+447456066354';
-const SUPPORT_WHATSAPP_LINK = `https://wa.me/447456066354?text=${encodeURIComponent('Hello TXL Express, I need help with my shipment.')}`;
+const SUPPORT_PHONE = '+44 7537 153468';
+const SUPPORT_PHONE_LINK = 'tel:+447537153468';
+const SUPPORT_WHATSAPP_LINK = `https://wa.me/447537153468?text=${encodeURIComponent('Hello TXL Express, I need help with my shipment.')}`;
 
 // Call and WhatsApp buttons. layout: 'row' (side by side), 'stack' (full width, one above the other)
 const ContactButtons = ({ layout = 'row', size = 'md' }) => {
